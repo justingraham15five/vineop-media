@@ -1,0 +1,75 @@
+{
+ "client": {
+  "name": "Pool Heating & Air",
+  "subaccount_id": "Olb8vFJIlfEtK2ziZ8L5",
+  "key_var": "GHL_POOL_TOKEN",
+  "posting_user_id": "2tvCPGjCo2dexnRGkc75",
+  "timezone": "America/New_York"
+ },
+ "accounts": {
+  "facebook": "689656381ef04a3cceca8dae_Olb8vFJIlfEtK2ziZ8L5_332105770159350_page",
+  "google": "6896567168a30be36fd1235a_Olb8vFJIlfEtK2ziZ8L5_11603114345078458261"
+ },
+ "posts": [
+  {
+   "platform": "facebook",
+   "placement": "post",
+   "media": "still-air-filter.jpg",
+   "when_label": "Mon, Dec 21 · 11:30 AM ET",
+   "schedule": "2026-12-21T16:30:00Z",
+   "caption": "**Quick tip: check your air filter.**\nA clogged filter makes your system work harder. Not sure which filter you need or how often to change it? We're happy to help.\n\nCall 📞 **706-597-1643**.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACTips #PoolHeatingAndAir",
+   "first_comment": "Schedule service: poolheatingandair.com/contact-us",
+   "campaign": "filter"
+  },
+  {
+   "platform": "google",
+   "placement": "post",
+   "media": "still-air-filter.jpg",
+   "when_label": "Mon, Dec 21 · 11:30 AM ET",
+   "schedule": "2026-12-21T16:30:00Z",
+   "caption": "**Quick tip: check your air filter.**\nA clogged filter makes your system work harder. Not sure which filter you need or how often to change it? We're happy to help.\n\nCall 📞 **706-597-1643**.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACTips #PoolHeatingAndAir",
+   "first_comment": "Schedule service: poolheatingandair.com/contact-us",
+   "campaign": "filter"
+  },
+  {
+   "platform": "facebook",
+   "placement": "post",
+   "media": "still-maintenance-plan.jpg",
+   "when_label": "Wed, Dec 23 · 12:00 PM ET",
+   "schedule": "2026-12-23T17:00:00Z",
+   "caption": "**Make seasonal checkups part of your routine.**\nOur Maintenance Plan covers seasonal service for your heating and cooling, so small issues get caught early.\n\nSee what's included or call 📞 **706-597-1643**.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #MaintenancePlan #PoolHeatingAndAir",
+   "first_comment": "See what's included: poolheatingandair.com/hvac-preventative-maintenance-plan",
+   "campaign": "plan"
+  },
+  {
+   "platform": "google",
+   "placement": "post",
+   "media": "still-maintenance-plan.jpg",
+   "when_label": "Wed, Dec 23 · 12:00 PM ET",
+   "schedule": "2026-12-23T17:00:00Z",
+   "caption": "**Make seasonal checkups part of your routine.**\nOur Maintenance Plan covers seasonal service for your heating and cooling, so small issues get caught early.\n\nSee what's included or call 📞 **706-597-1643**.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #MaintenancePlan #PoolHeatingAndAir",
+   "first_comment": "See what's included: poolheatingandair.com/hvac-preventative-maintenance-plan",
+   "campaign": "plan"
+  },
+  {
+   "platform": "facebook",
+   "placement": "post",
+   "media": "still-new-system.jpg",
+   "when_label": "Sat, Dec 26 · 10:00 AM ET",
+   "schedule": "2026-12-26T15:00:00Z",
+   "caption": "**Thinking about a new system?**\nWe replace residential and commercial gas packs, heat pumps, mini-splits and gas furnaces, and we offer flexible financing options.\n\nCall 📞 **706-597-1643** to talk it through.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACInstallation #PoolHeatingAndAir",
+   "first_comment": "Learn more about installation: poolheatingandair.com/our-services/hvac-installation-augusta-ga",
+   "campaign": "new"
+  },
+  {
+   "platform": "google",
+   "placement": "post",
+   "media": "still-new-system.jpg",
+   "when_label": "Sat, Dec 26 · 10:00 AM ET",
+   "schedule": "2026-12-26T15:00:00Z",
+   "caption": "**Thinking about a new system?**\nWe replace residential and commercial gas packs, heat pumps, mini-splits and gas furnaces, and we offer flexible financing options.\n\nCall 📞 **706-597-1643** to talk it through.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACInstallation #PoolHeatingAndAir",
+   "first_comment": "Learn more about installation: poolheatingandair.com/our-services/hvac-installation-augusta-ga",
+   "campaign": "new"
+  }
+ ]
+}

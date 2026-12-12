@@ -1,0 +1,76 @@
+{
+ "client": {
+  "name": "Pool Heating & Air",
+  "subaccount_id": "Olb8vFJIlfEtK2ziZ8L5",
+  "key_var": "GHL_POOL_TOKEN",
+  "posting_user_id": "2tvCPGjCo2dexnRGkc75",
+  "timezone": "America/New_York"
+ },
+ "accounts": {
+  "facebook": "689656381ef04a3cceca8dae_Olb8vFJIlfEtK2ziZ8L5_332105770159350_page",
+  "google": "6896567168a30be36fd1235a_Olb8vFJIlfEtK2ziZ8L5_11603114345078458261"
+ },
+ "posts": [
+  {
+   "platform": "facebook",
+   "placement": "post",
+   "media": "pool-hiring-video-fade.mp4",
+   "when_label": "Tue, Dec 15 · 11:30 AM ET",
+   "schedule": "2026-12-15T16:30:00Z",
+   "caption": "**Cold nights are here and our crew is growing!**\nPool Heating & Air is hiring:\n✅ **Experienced Service Technicians**\n✅ **Experienced Installers**\n✅ **Assistant Installers**\n\nJoin a family owned team serving the CSRA since 2001. Stop by 1014 Augusta Rd, Thomson, GA 30824 (Mon–Fri, 8 AM–5 PM) or call 📞 **706-597-1643**.\n\n#NowHiring #HVACJobs #Thomson #CSRA #PoolHeatingAndAir",
+   "first_comment": "Questions about the jobs? Call 706-597-1643 or visit poolheatingandair.com",
+   "campaign": "hiring",
+   "thumb": "pool-hiring-thumb.jpg"
+  },
+  {
+   "platform": "google",
+   "placement": "post",
+   "media": "pool-hiring-google-still.jpg",
+   "when_label": "Tue, Dec 15 · 11:30 AM ET",
+   "schedule": "2026-12-15T16:30:00Z",
+   "caption": "**Cold nights are here and our crew is growing!**\nPool Heating & Air is hiring:\n✅ **Experienced Service Technicians**\n✅ **Experienced Installers**\n✅ **Assistant Installers**\n\nJoin a family owned team serving the CSRA since 2001. Stop by 1014 Augusta Rd, Thomson, GA 30824 (Mon–Fri, 8 AM–5 PM) or call 📞 **706-597-1643**.\n\n#NowHiring #HVACJobs #Thomson #CSRA #PoolHeatingAndAir",
+   "first_comment": "Questions about the jobs? Call 706-597-1643 or visit poolheatingandair.com",
+   "campaign": "hiring"
+  },
+  {
+   "platform": "facebook",
+   "placement": "post",
+   "media": "still-heat-ready.jpg",
+   "when_label": "Thu, Dec 17 · 12:00 PM ET",
+   "schedule": "2026-12-17T17:00:00Z",
+   "caption": "**Is your heat ready for the cold?**\nA seasonal tune-up helps catch small problems before they turn into a no-heat call. We service all makes and models.\n\nCall 📞 **706-597-1643** to schedule.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACTuneUp #PoolHeatingAndAir",
+   "first_comment": "Ask about our maintenance plan: poolheatingandair.com/hvac-preventative-maintenance-plan",
+   "campaign": "heat"
+  },
+  {
+   "platform": "google",
+   "placement": "post",
+   "media": "still-heat-ready.jpg",
+   "when_label": "Thu, Dec 17 · 12:00 PM ET",
+   "schedule": "2026-12-17T17:00:00Z",
+   "caption": "**Is your heat ready for the cold?**\nA seasonal tune-up helps catch small problems before they turn into a no-heat call. We service all makes and models.\n\nCall 📞 **706-597-1643** to schedule.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACTuneUp #PoolHeatingAndAir",
+   "first_comment": "Ask about our maintenance plan: poolheatingandair.com/hvac-preventative-maintenance-plan",
+   "campaign": "heat"
+  },
+  {
+   "platform": "facebook",
+   "placement": "post",
+   "media": "still-weekend-heat.jpg",
+   "when_label": "Sat, Dec 19 · 10:00 AM ET",
+   "schedule": "2026-12-19T15:00:00Z",
+   "caption": "**No heat on a weekend?**\nOur office is open Monday–Friday, 8 AM–5 PM, and we offer after-hours and weekend service.\n\nCall 📞 **706-597-1643**.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACService #PoolHeatingAndAir",
+   "first_comment": "Schedule service: poolheatingandair.com/contact-us",
+   "campaign": "weekend"
+  },
+  {
+   "platform": "google",
+   "placement": "post",
+   "media": "still-weekend-heat.jpg",
+   "when_label": "Sat, Dec 19 · 10:00 AM ET",
+   "schedule": "2026-12-19T15:00:00Z",
+   "caption": "**No heat on a weekend?**\nOur office is open Monday–Friday, 8 AM–5 PM, and we offer after-hours and weekend service.\n\nCall 📞 **706-597-1643**.\n\nServing Augusta, Thomson, and the CSRA. Done right the first time.\n\n#AugustaGA #CSRA #HVACService #PoolHeatingAndAir",
+   "first_comment": "Schedule service: poolheatingandair.com/contact-us",
+   "campaign": "weekend"
+  }
+ ]
+}
